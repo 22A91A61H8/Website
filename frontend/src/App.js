@@ -227,7 +227,10 @@ function App() {
             <CardDescription className="text-slate-300">Master skills with AI-powered learning</CardDescription>
           </CardHeader>
           <CardContent>
-            <Tabs value={isLogin ? 'login' : 'register'} onValueChange={(v) => setIsLogin(v === 'login')}>
+            <Tabs value={isLogin ? 'login' : 'register'} onValueChange={(v) => {
+              setIsLogin(v === 'login');
+              setError(''); // Clear error when switching tabs
+            }}>
               <TabsList className="grid w-full grid-cols-2 bg-slate-700">
                 <TabsTrigger value="login" className="text-slate-300">Login</TabsTrigger>
                 <TabsTrigger value="register" className="text-slate-300">Register</TabsTrigger>
