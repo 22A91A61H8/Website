@@ -4,7 +4,7 @@ import json
 from datetime import datetime
 
 class LearningPlatformAPITester:
-    def __init__(self, base_url="https://b06eb27f-4c7c-4a9e-9d17-d75fefa9ed9a.preview.emergentagent.com"):
+    def __init__(self, base_url="https://75cee0fa-be2b-475c-a327-8fc08fc88b49.preview.emergentagent.com"):
         self.base_url = base_url
         self.tests_run = 0
         self.tests_passed = 0
