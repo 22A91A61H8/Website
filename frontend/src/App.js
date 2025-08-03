@@ -177,7 +177,7 @@ function App() {
       question_id: currentQuestion.id,
       user_answer: selectedAnswer,
       is_correct: isCorrect,
-      time_taken: timeSpent / questions.length // Average time per question
+      time_taken: Math.max(1, Math.floor(timeSpent / (currentQuestionIndex + 1))) // Time per question so far
     };
     
     setUserAnswers(prev => [...prev, answer]);
